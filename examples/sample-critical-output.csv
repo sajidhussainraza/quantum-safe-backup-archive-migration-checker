@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,archive-estate-1,archive_encryption_inventoried,Archive encryption not inventoried,Old backup crypto is rarely documented.,Inventory algorithms and keys per archive set.,0.0,F,CRITICAL
+critical,archive-estate-1,retention_mapped,Archive retention not mapped,Unknown retention hides decade-long exposure.,Map retention per archive and data class.,0.0,F,CRITICAL
+critical,archive-estate-2,archive_encryption_inventoried,Archive encryption not inventoried,Old backup crypto is rarely documented.,Inventory algorithms and keys per archive set.,0.0,F,CRITICAL
+critical,archive-estate-2,retention_mapped,Archive retention not mapped,Unknown retention hides decade-long exposure.,Map retention per archive and data class.,0.0,F,CRITICAL
+critical,archive-estate-3,archive_encryption_inventoried,Archive encryption not inventoried,Old backup crypto is rarely documented.,Inventory algorithms and keys per archive set.,0.0,F,CRITICAL
+critical,archive-estate-3,retention_mapped,Archive retention not mapped,Unknown retention hides decade-long exposure.,Map retention per archive and data class.,0.0,F,CRITICAL
+high,archive-estate-1,key_escrow_reviewed,Key escrow not reviewed,Escrowed classical keys unlock every archive.,Review escrow design for PQC transition.,0.0,F,CRITICAL
+high,archive-estate-1,media_refresh_scheduled,Media refresh not scheduled,Tape and disk archives decay before migration.,Schedule media refresh with crypto upgrade.,0.0,F,CRITICAL
+high,archive-estate-1,reencryption_planned,Archive re-encryption not planned,Cold data stays classically encrypted forever.,Plan re-encryption or hybrid re-wrapping.,0.0,F,CRITICAL
+high,archive-estate-2,key_escrow_reviewed,Key escrow not reviewed,Escrowed classical keys unlock every archive.,Review escrow design for PQC transition.,0.0,F,CRITICAL
+high,archive-estate-2,media_refresh_scheduled,Media refresh not scheduled,Tape and disk archives decay before migration.,Schedule media refresh with crypto upgrade.,0.0,F,CRITICAL
+high,archive-estate-2,reencryption_planned,Archive re-encryption not planned,Cold data stays classically encrypted forever.,Plan re-encryption or hybrid re-wrapping.,0.0,F,CRITICAL
+high,archive-estate-3,key_escrow_reviewed,Key escrow not reviewed,Escrowed classical keys unlock every archive.,Review escrow design for PQC transition.,0.0,F,CRITICAL
+high,archive-estate-3,media_refresh_scheduled,Media refresh not scheduled,Tape and disk archives decay before migration.,Schedule media refresh with crypto upgrade.,0.0,F,CRITICAL
+high,archive-estate-3,reencryption_planned,Archive re-encryption not planned,Cold data stays classically encrypted forever.,Plan re-encryption or hybrid re-wrapping.,0.0,F,CRITICAL
+medium,archive-estate-1,destruction_process_defined,Destruction process not defined,Expired archives linger as liability.,Define certified destruction for expired media.,0.0,F,CRITICAL
+medium,archive-estate-1,restore_tested,Restore not tested,Untested archives fail when needed most.,Test restores including key recovery.,0.0,F,CRITICAL
+medium,archive-estate-2,destruction_process_defined,Destruction process not defined,Expired archives linger as liability.,Define certified destruction for expired media.,0.0,F,CRITICAL
+medium,archive-estate-2,restore_tested,Restore not tested,Untested archives fail when needed most.,Test restores including key recovery.,0.0,F,CRITICAL
+medium,archive-estate-3,destruction_process_defined,Destruction process not defined,Expired archives linger as liability.,Define certified destruction for expired media.,0.0,F,CRITICAL
+medium,archive-estate-3,restore_tested,Restore not tested,Untested archives fail when needed most.,Test restores including key recovery.,0.0,F,CRITICAL
+low,archive-estate-1,migration_timeline_documented,Migration timeline not documented,Undated archive migration slips past retention.,"Document phases, owners and dates.",0.0,F,CRITICAL
+low,archive-estate-2,migration_timeline_documented,Migration timeline not documented,Undated archive migration slips past retention.,"Document phases, owners and dates.",0.0,F,CRITICAL
+low,archive-estate-3,migration_timeline_documented,Migration timeline not documented,Undated archive migration slips past retention.,"Document phases, owners and dates.",0.0,F,CRITICAL

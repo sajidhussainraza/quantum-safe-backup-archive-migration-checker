@@ -1,0 +1,221 @@
+{
+  "tool": "quantum-safe-backup-archive-migration-checker",
+  "version": "1.0.0",
+  "title": "Quantum Safe Backup Archive Migration Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "archive-estate-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "archive-estate-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "archive-estate-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "archive-estate-1",
+      "id": "archive_encryption_inventoried",
+      "title": "Archive encryption not inventoried",
+      "detail": "Old backup crypto is rarely documented.",
+      "fix": "Inventory algorithms and keys per archive set."
+    },
+    {
+      "severity": "critical",
+      "subject": "archive-estate-1",
+      "id": "retention_mapped",
+      "title": "Archive retention not mapped",
+      "detail": "Unknown retention hides decade-long exposure.",
+      "fix": "Map retention per archive and data class."
+    },
+    {
+      "severity": "critical",
+      "subject": "archive-estate-2",
+      "id": "archive_encryption_inventoried",
+      "title": "Archive encryption not inventoried",
+      "detail": "Old backup crypto is rarely documented.",
+      "fix": "Inventory algorithms and keys per archive set."
+    },
+    {
+      "severity": "critical",
+      "subject": "archive-estate-2",
+      "id": "retention_mapped",
+      "title": "Archive retention not mapped",
+      "detail": "Unknown retention hides decade-long exposure.",
+      "fix": "Map retention per archive and data class."
+    },
+    {
+      "severity": "critical",
+      "subject": "archive-estate-3",
+      "id": "archive_encryption_inventoried",
+      "title": "Archive encryption not inventoried",
+      "detail": "Old backup crypto is rarely documented.",
+      "fix": "Inventory algorithms and keys per archive set."
+    },
+    {
+      "severity": "critical",
+      "subject": "archive-estate-3",
+      "id": "retention_mapped",
+      "title": "Archive retention not mapped",
+      "detail": "Unknown retention hides decade-long exposure.",
+      "fix": "Map retention per archive and data class."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-1",
+      "id": "key_escrow_reviewed",
+      "title": "Key escrow not reviewed",
+      "detail": "Escrowed classical keys unlock every archive.",
+      "fix": "Review escrow design for PQC transition."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-1",
+      "id": "media_refresh_scheduled",
+      "title": "Media refresh not scheduled",
+      "detail": "Tape and disk archives decay before migration.",
+      "fix": "Schedule media refresh with crypto upgrade."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-1",
+      "id": "reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Cold data stays classically encrypted forever.",
+      "fix": "Plan re-encryption or hybrid re-wrapping."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-2",
+      "id": "key_escrow_reviewed",
+      "title": "Key escrow not reviewed",
+      "detail": "Escrowed classical keys unlock every archive.",
+      "fix": "Review escrow design for PQC transition."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-2",
+      "id": "media_refresh_scheduled",
+      "title": "Media refresh not scheduled",
+      "detail": "Tape and disk archives decay before migration.",
+      "fix": "Schedule media refresh with crypto upgrade."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-2",
+      "id": "reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Cold data stays classically encrypted forever.",
+      "fix": "Plan re-encryption or hybrid re-wrapping."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-3",
+      "id": "key_escrow_reviewed",
+      "title": "Key escrow not reviewed",
+      "detail": "Escrowed classical keys unlock every archive.",
+      "fix": "Review escrow design for PQC transition."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-3",
+      "id": "media_refresh_scheduled",
+      "title": "Media refresh not scheduled",
+      "detail": "Tape and disk archives decay before migration.",
+      "fix": "Schedule media refresh with crypto upgrade."
+    },
+    {
+      "severity": "high",
+      "subject": "archive-estate-3",
+      "id": "reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Cold data stays classically encrypted forever.",
+      "fix": "Plan re-encryption or hybrid re-wrapping."
+    },
+    {
+      "severity": "medium",
+      "subject": "archive-estate-1",
+      "id": "destruction_process_defined",
+      "title": "Destruction process not defined",
+      "detail": "Expired archives linger as liability.",
+      "fix": "Define certified destruction for expired media."
+    },
+    {
+      "severity": "medium",
+      "subject": "archive-estate-1",
+      "id": "restore_tested",
+      "title": "Restore not tested",
+      "detail": "Untested archives fail when needed most.",
+      "fix": "Test restores including key recovery."
+    },
+    {
+      "severity": "medium",
+      "subject": "archive-estate-2",
+      "id": "destruction_process_defined",
+      "title": "Destruction process not defined",
+      "detail": "Expired archives linger as liability.",
+      "fix": "Define certified destruction for expired media."
+    },
+    {
+      "severity": "medium",
+      "subject": "archive-estate-2",
+      "id": "restore_tested",
+      "title": "Restore not tested",
+      "detail": "Untested archives fail when needed most.",
+      "fix": "Test restores including key recovery."
+    },
+    {
+      "severity": "medium",
+      "subject": "archive-estate-3",
+      "id": "destruction_process_defined",
+      "title": "Destruction process not defined",
+      "detail": "Expired archives linger as liability.",
+      "fix": "Define certified destruction for expired media."
+    },
+    {
+      "severity": "medium",
+      "subject": "archive-estate-3",
+      "id": "restore_tested",
+      "title": "Restore not tested",
+      "detail": "Untested archives fail when needed most.",
+      "fix": "Test restores including key recovery."
+    },
+    {
+      "severity": "low",
+      "subject": "archive-estate-1",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated archive migration slips past retention.",
+      "fix": "Document phases, owners and dates."
+    },
+    {
+      "severity": "low",
+      "subject": "archive-estate-2",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated archive migration slips past retention.",
+      "fix": "Document phases, owners and dates."
+    },
+    {
+      "severity": "low",
+      "subject": "archive-estate-3",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated archive migration slips past retention.",
+      "fix": "Document phases, owners and dates."
+    }
+  ]
+}

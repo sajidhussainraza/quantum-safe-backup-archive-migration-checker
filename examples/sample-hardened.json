@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "archive_estates": [
+    {
+      "id": "archive-estate-1",
+      "criticality": "critical",
+      "retention_mapped": true,
+      "archive_encryption_inventoried": true,
+      "key_escrow_reviewed": true,
+      "reencryption_planned": true,
+      "media_refresh_scheduled": true,
+      "restore_tested": true,
+      "destruction_process_defined": true,
+      "migration_timeline_documented": true
+    },
+    {
+      "id": "archive-estate-2",
+      "criticality": "high",
+      "retention_mapped": true,
+      "archive_encryption_inventoried": true,
+      "key_escrow_reviewed": true,
+      "reencryption_planned": true,
+      "media_refresh_scheduled": true,
+      "restore_tested": true,
+      "destruction_process_defined": true,
+      "migration_timeline_documented": true
+    },
+    {
+      "id": "archive-estate-3",
+      "criticality": "medium",
+      "retention_mapped": true,
+      "archive_encryption_inventoried": true,
+      "key_escrow_reviewed": true,
+      "reencryption_planned": true,
+      "media_refresh_scheduled": true,
+      "restore_tested": true,
+      "destruction_process_defined": true,
+      "migration_timeline_documented": true
+    }
+  ]
+}

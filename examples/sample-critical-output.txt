@@ -1,0 +1,86 @@
+Quantum Safe Backup Archive Migration Checker
+=============================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - archive-estate-1: 0.0/100 (critical)
+  - archive-estate-2: 0.0/100 (high)
+  - archive-estate-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] archive-estate-1: Archive encryption not inventoried
+  Old backup crypto is rarely documented.
+  Fix: Inventory algorithms and keys per archive set.
+[CRITICAL] archive-estate-1: Archive retention not mapped
+  Unknown retention hides decade-long exposure.
+  Fix: Map retention per archive and data class.
+[CRITICAL] archive-estate-2: Archive encryption not inventoried
+  Old backup crypto is rarely documented.
+  Fix: Inventory algorithms and keys per archive set.
+[CRITICAL] archive-estate-2: Archive retention not mapped
+  Unknown retention hides decade-long exposure.
+  Fix: Map retention per archive and data class.
+[CRITICAL] archive-estate-3: Archive encryption not inventoried
+  Old backup crypto is rarely documented.
+  Fix: Inventory algorithms and keys per archive set.
+[CRITICAL] archive-estate-3: Archive retention not mapped
+  Unknown retention hides decade-long exposure.
+  Fix: Map retention per archive and data class.
+[HIGH] archive-estate-1: Key escrow not reviewed
+  Escrowed classical keys unlock every archive.
+  Fix: Review escrow design for PQC transition.
+[HIGH] archive-estate-1: Media refresh not scheduled
+  Tape and disk archives decay before migration.
+  Fix: Schedule media refresh with crypto upgrade.
+[HIGH] archive-estate-1: Archive re-encryption not planned
+  Cold data stays classically encrypted forever.
+  Fix: Plan re-encryption or hybrid re-wrapping.
+[HIGH] archive-estate-2: Key escrow not reviewed
+  Escrowed classical keys unlock every archive.
+  Fix: Review escrow design for PQC transition.
+[HIGH] archive-estate-2: Media refresh not scheduled
+  Tape and disk archives decay before migration.
+  Fix: Schedule media refresh with crypto upgrade.
+[HIGH] archive-estate-2: Archive re-encryption not planned
+  Cold data stays classically encrypted forever.
+  Fix: Plan re-encryption or hybrid re-wrapping.
+[HIGH] archive-estate-3: Key escrow not reviewed
+  Escrowed classical keys unlock every archive.
+  Fix: Review escrow design for PQC transition.
+[HIGH] archive-estate-3: Media refresh not scheduled
+  Tape and disk archives decay before migration.
+  Fix: Schedule media refresh with crypto upgrade.
+[HIGH] archive-estate-3: Archive re-encryption not planned
+  Cold data stays classically encrypted forever.
+  Fix: Plan re-encryption or hybrid re-wrapping.
+[MEDIUM] archive-estate-1: Destruction process not defined
+  Expired archives linger as liability.
+  Fix: Define certified destruction for expired media.
+[MEDIUM] archive-estate-1: Restore not tested
+  Untested archives fail when needed most.
+  Fix: Test restores including key recovery.
+[MEDIUM] archive-estate-2: Destruction process not defined
+  Expired archives linger as liability.
+  Fix: Define certified destruction for expired media.
+[MEDIUM] archive-estate-2: Restore not tested
+  Untested archives fail when needed most.
+  Fix: Test restores including key recovery.
+[MEDIUM] archive-estate-3: Destruction process not defined
+  Expired archives linger as liability.
+  Fix: Define certified destruction for expired media.
+[MEDIUM] archive-estate-3: Restore not tested
+  Untested archives fail when needed most.
+  Fix: Test restores including key recovery.
+[LOW] archive-estate-1: Migration timeline not documented
+  Undated archive migration slips past retention.
+  Fix: Document phases, owners and dates.
+[LOW] archive-estate-2: Migration timeline not documented
+  Undated archive migration slips past retention.
+  Fix: Document phases, owners and dates.
+[LOW] archive-estate-3: Migration timeline not documented
+  Undated archive migration slips past retention.
+  Fix: Document phases, owners and dates.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
